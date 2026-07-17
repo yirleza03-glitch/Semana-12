@@ -1,0 +1,9 @@
+describe el problema comunitario 
+el objetivo y adjunta detalles básicos 
+
+eelsistema guarda la información y genera
+un link unico para compatir
+
+entra al limk y registra 
+su apoyo con datos minimos para proteger
+su privacidad 
